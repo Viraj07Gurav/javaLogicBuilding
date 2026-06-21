@@ -16,11 +16,11 @@ public class ReverseSentence {
 
             }
             rev += " ";
-            for (String word : arr) {
-                char ch = Character.toUpperCase(word.charAt(0));
-                String newWord = ch + word.substring(1);
-                System.out.print(newWord + " ");
-            }
+            // for (String word : arr) {
+            //     char ch = Character.toUpperCase(word.charAt(0));
+            //     String newWord = ch + word.substring(1);
+            //     System.out.print(newWord + " ");
+            // }
 
         }
         System.out.println(rev + " ");
